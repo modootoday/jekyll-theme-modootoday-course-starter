@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: install-ruby.md
+permalink: /lessons/install-ruby/index.md
+---

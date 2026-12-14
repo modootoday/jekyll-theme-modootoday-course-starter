@@ -1,0 +1,8 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Learn
+    items:
+      - {title: Course, url: /course/}
+      - {title: First lesson, url: /lessons/install-ruby/}
+      - {title: Handbook, url: /handbook/}
+copyright: © Example Academy

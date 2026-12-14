@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: turn-on-pages.md
+permalink: /lessons/turn-on-pages/index.md
+---
