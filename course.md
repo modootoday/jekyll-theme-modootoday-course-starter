@@ -9,3 +9,5 @@ modules:
   - {title: "Publish", lessons: [{title: "Push to GitHub", url: /lessons/push-to-github/, minutes: 10}, {title: "Turn on Pages", url: /lessons/turn-on-pages/, minutes: 5}]}
 ---
 No prior experience is needed. You need a computer and a GitHub account.
+
+[Start the first lesson](../lessons/install-ruby/)

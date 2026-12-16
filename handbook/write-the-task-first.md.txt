@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: write-the-task-first.md
+permalink: /handbook/write-the-task-first/index.md
+---
