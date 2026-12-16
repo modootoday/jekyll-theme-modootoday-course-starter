@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: why-pages-go-unread.md
+permalink: /handbook/why-pages-go-unread/index.md
+---

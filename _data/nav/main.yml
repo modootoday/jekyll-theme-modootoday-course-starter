@@ -1,3 +1,9 @@
 - {title: Home, url: /}
-- {title: Course, url: /course/}
+- title: Course
+  url: /course/
+  items:
+    - {title: Install Ruby, url: /lessons/install-ruby/}
+    - {title: Create a site, url: /lessons/create-a-site/}
+    - {title: Push to GitHub, url: /lessons/push-to-github/}
+    - {title: Turn on Pages, url: /lessons/turn-on-pages/}
 - {title: Handbook, url: /handbook/}
