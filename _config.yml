@@ -11,6 +11,8 @@ exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # The share image link previews show when a page sets none (1200x630).
+  og_image: {path: /assets/images/og.webp, alt: "Example Academy, a course site with a syllabus, lessons and a handbook", width: 1200, height: 630}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
   # Lessons link to the previous and next lesson, in the order of the Course menu.
