@@ -1,0 +1,8 @@
+---
+layout: llms-full
+title: Lessons (Markdown)
+description: Step-by-step course lessons in one Markdown file.
+section: /lessons/
+permalink: /llms-lessons.txt
+search: false
+---
