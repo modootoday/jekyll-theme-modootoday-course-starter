@@ -1,0 +1,8 @@
+---
+layout: llms-full
+title: Handbook (Markdown)
+description: Course handbook chapters in one Markdown file.
+section: /handbook/
+permalink: /llms-handbook.txt
+search: false
+---
