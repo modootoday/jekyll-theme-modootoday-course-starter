@@ -16,7 +16,7 @@ modules:
 ---
 No prior experience is needed. You need a computer, a terminal window, and a GitHub account. Each lesson builds on the previous one and finishes with a short verification checklist.
 
-![Curriculum diagram showing two modules and four lessons taking 50 minutes total: Install Ruby (15 min), Create a site (20 min), Push to GitHub (10 min), and Turn on Pages (5 min), supported by the 3-chapter companion handbook](../assets/images/curriculum-map.svg){: width="800" height="320" }
+![Curriculum diagram showing two modules and four lessons taking 50 minutes total: Install Ruby (15 min), Create a site (20 min), Push to GitHub (10 min), and Turn on Pages (5 min), supported by the 3-chapter companion handbook](../assets/images/curriculum-map.svg)
 
 ## What you will need
 
