@@ -16,8 +16,6 @@ modules:
 ---
 No prior experience is needed. You need a computer, a terminal window, and a GitHub account. Each lesson builds on the previous one and finishes with a short verification checklist.
 
-![Curriculum diagram showing two modules and four lessons taking 50 minutes total: Install Ruby (15 min), Create a site (20 min), Push to GitHub (10 min), and Turn on Pages (5 min), supported by the 3-chapter companion handbook](../assets/images/curriculum-map.svg)
-
 ## What you will need
 
 - A laptop or desktop running macOS, Linux, or Windows.
@@ -33,3 +31,7 @@ After completing Module 1 and Module 2, you will be able to:
 - Create a site from a template repository and preview changes locally before publishing.
 - Stage, commit, and push clean Markdown and configuration updates with Git.
 - Enable automated builds with GitHub Actions and verify a live HTTPS site.
+
+## Curriculum map
+
+![Curriculum diagram showing two modules and four lessons taking 50 minutes total: Install Ruby (15 min), Create a site (20 min), Push to GitHub (10 min), and Turn on Pages (5 min), supported by the 3-chapter companion handbook](../assets/images/curriculum-map.svg)
