@@ -7,12 +7,22 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Academy, a course site with a syllabus, lessons and a handbook", width: 1200, height: 630}
+  csp: strict
+  schema: {strict: true}
+  search: {palette: true, hybrid: true}
+  pwa: {enabled: true, short_name: "Course"}
+  print: true
+  code_run: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
   # Lessons link to the previous and next lesson, in the order of the Course menu.

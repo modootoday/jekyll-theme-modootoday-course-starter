@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Example Academy Curriculum Map</title>
+  <desc id="desc">Two modules and four short lessons totaling 50 minutes: Module 1 Set up (Install Ruby 15 min, Create a site 20 min) leads to Module 2 Publish (Push to GitHub 10 min, Turn on Pages 5 min), supported by the 3-chapter companion handbook.</desc>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="320" rx="12" fill="#f8f5f2" stroke="#e4ddd6" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="800" height="6" rx="3" fill="#b83d1c"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#b83d1c">CURRICULUM ROADMAP</text>
+  <text x="32" y="60" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1a1a1a">Build and publish your first site in 50 minutes</text>
+
+  <!-- Module 1 container -->
+  <rect x="32" y="84" width="356" height="142" rx="10" fill="#ffffff" stroke="#dcd4cc" stroke-width="1.5"/>
+  <rect x="48" y="98" width="86" height="22" rx="11" fill="#f3e5e0"/>
+  <text x="91" y="113" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#b83d1c">MODULE 1</text>
+  <text x="146" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1a1a1a">Set up</text>
+  <text x="370" y="114" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#666666">35 min</text>
+
+  <!-- Lesson 1 -->
+  <rect x="48" y="132" width="148" height="78" rx="8" fill="#fcfaf8" stroke="#e4ddd6" stroke-width="1.2"/>
+  <circle cx="68" cy="152" r="10" fill="#b83d1c"/>
+  <text x="68" y="156" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+  <text x="86" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Install Ruby</text>
+  <text x="58" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#555555">Verify ruby --version</text>
+  <text x="58" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#b83d1c">15 min</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="196" y1="171" x2="218" y2="171" stroke="#b83d1c" stroke-width="2"/>
+  <polygon points="218,166 226,171 218,176" fill="#b83d1c"/>
+
+  <!-- Lesson 2 -->
+  <rect x="226" y="132" width="146" height="78" rx="8" fill="#fcfaf8" stroke="#e4ddd6" stroke-width="1.2"/>
+  <circle cx="246" cy="152" r="10" fill="#b83d1c"/>
+  <text x="246" y="156" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+  <text x="264" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Create a site</text>
+  <text x="236" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#555555">Clone &amp; local preview</text>
+  <text x="236" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#b83d1c">20 min</text>
+
+  <!-- Arrow Module 1 -> Module 2 -->
+  <line x1="388" y1="155" x2="404" y2="155" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="404,150 412,155 404,160" fill="#1a1a1a"/>
+
+  <!-- Module 2 container -->
+  <rect x="412" y="84" width="356" height="142" rx="10" fill="#ffffff" stroke="#dcd4cc" stroke-width="1.5"/>
+  <rect x="428" y="98" width="86" height="22" rx="11" fill="#e6ecf5"/>
+  <text x="471" y="113" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#23406e">MODULE 2</text>
+  <text x="526" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1a1a1a">Publish</text>
+  <text x="750" y="114" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#666666">15 min</text>
+
+  <!-- Lesson 3 -->
+  <rect x="428" y="132" width="148" height="78" rx="8" fill="#f7f9fc" stroke="#d9e2ee" stroke-width="1.2"/>
+  <circle cx="448" cy="152" r="10" fill="#23406e"/>
+  <text x="448" y="156" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+  <text x="466" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Push to GitHub</text>
+  <text x="438" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#555555">Commit &amp; push source</text>
+  <text x="438" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#23406e">10 min</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="576" y1="171" x2="598" y2="171" stroke="#23406e" stroke-width="2"/>
+  <polygon points="598,166 606,171 598,176" fill="#23406e"/>
+
+  <!-- Lesson 4 -->
+  <rect x="606" y="132" width="146" height="78" rx="8" fill="#f7f9fc" stroke="#d9e2ee" stroke-width="1.2"/>
+  <circle cx="626" cy="152" r="10" fill="#23406e"/>
+  <text x="626" y="156" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+  <text x="644" y="156" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Turn on Pages</text>
+  <text x="616" y="178" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#555555">Live via GitHub Actions</text>
+  <text x="616" y="196" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#23406e">5 min</text>
+
+  <!-- Companion Handbook strip -->
+  <rect x="32" y="244" width="736" height="52" rx="10" fill="#1f2448"/>
+  <text x="54" y="267" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#f0b65c">COMPANION HANDBOOK</text>
+  <text x="54" y="284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Writing pages people finish — 3 chapters: Why pages go unread · Write the task first · Cut, then cut again</text>
+  <text x="746" y="275" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#d8ddf0">96 p.</text>
+</svg>
