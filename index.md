@@ -8,6 +8,11 @@ hero:
   actions:
     - {label: See the course, url: /course/}
     - {label: Read the handbook, url: /handbook/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Academy four-lesson learning path from setup to publishing a live website"
+    width: 960
+    height: 540
 ---
 ## How it works
 
