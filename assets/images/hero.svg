@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="course-hero" shape-rendering="geometricPrecision">
+  <title id="course-hero">Example Academy four-lesson learning path from setup to publishing a live website</title>
+  <rect x="1" y="1" width="958" height="538" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="42" y="38" width="194" height="28" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="139" y="57" text-anchor="middle" fill="#4338ca" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.06em">FOUR SHORT LESSONS</text>
+  <text x="918" y="57" text-anchor="end" fill="#64748b" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="12.5" font-weight="600">50 minutes total</text>
+
+  <line x1="145" y1="162" x2="815" y2="162" stroke="#c7d2fe" stroke-width="6" stroke-linecap="round"/>
+  <line x1="145" y1="162" x2="592" y2="162" stroke="#4f46e5" stroke-width="6" stroke-linecap="round"/>
+
+  <rect x="42" y="196" width="204" height="220" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <circle cx="144" cy="162" r="22" fill="#4f46e5"/>
+  <text x="144" y="168" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700">01</text>
+  <text x="64" y="238" fill="#4338ca" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">10 MIN</text>
+  <text x="64" y="270" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Setup</text>
+  <text x="64" y="300" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Create a folder and</text>
+  <text x="64" y="320" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">initialize your Git</text>
+  <text x="64" y="340" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">repository.</text>
+  <rect x="64" y="370" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="106" y="386" text-anchor="middle" fill="#166534" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">Checklist</text>
+
+  <rect x="266" y="196" width="204" height="220" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <circle cx="368" cy="162" r="22" fill="#4f46e5"/>
+  <text x="368" y="168" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700">02</text>
+  <text x="288" y="238" fill="#4338ca" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">15 MIN</text>
+  <text x="288" y="270" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Write pages</text>
+  <text x="288" y="300" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Draft clean headings,</text>
+  <text x="288" y="320" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">lists, and links in</text>
+  <text x="288" y="340" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">plain Markdown.</text>
+  <rect x="288" y="370" width="84" height="24" rx="12" fill="#dcfce7"/>
+  <text x="330" y="386" text-anchor="middle" fill="#166534" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">Checklist</text>
+
+  <rect x="490" y="196" width="204" height="220" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <circle cx="592" cy="162" r="22" fill="#4f46e5"/>
+  <text x="592" y="168" text-anchor="middle" fill="#ffffff" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700">03</text>
+  <text x="512" y="238" fill="#4338ca" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">15 MIN</text>
+  <text x="512" y="270" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Preview</text>
+  <text x="512" y="300" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Build locally, inspect</text>
+  <text x="512" y="320" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">mobile views, and fix</text>
+  <text x="512" y="340" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">any broken links.</text>
+  <rect x="512" y="370" width="84" height="24" rx="12" fill="#eef2ff"/>
+  <text x="554" y="386" text-anchor="middle" fill="#4338ca" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">Active</text>
+
+  <rect x="714" y="196" width="204" height="220" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="816" cy="162" r="22" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="816" y="168" text-anchor="middle" fill="#334155" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" font-weight="700">04</text>
+  <text x="736" y="238" fill="#64748b" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">10 MIN</text>
+  <text x="736" y="270" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Publish</text>
+  <text x="736" y="300" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">Push to GitHub and</text>
+  <text x="736" y="320" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">verify your live site</text>
+  <text x="736" y="340" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13">deploys cleanly.</text>
+  <rect x="736" y="370" width="84" height="24" rx="12" fill="#f1f5f9"/>
+  <text x="778" y="386" text-anchor="middle" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">Live URL</text>
+
+  <rect x="42" y="446" width="876" height="58" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="70" y="480" fill="#3730a3" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Plus the three-chapter handbook:</text>
+  <text x="330" y="480" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13.5">Structure · Plain writing · Final checklist before sharing</text>
+</svg>
